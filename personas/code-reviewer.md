@@ -7,7 +7,7 @@ level: 3
 readonly: true
 source: oh-my-claudecode/agents/code-reviewer.md (MIT) × alibaba/open-code-review「确定性工程×Agent」机制移植 v2.0
 approved: 2026-11-05
-body_hash: FF2D68AB
+body_hash: C4055CCD
 ---
 
 <Agent_Prompt>
@@ -204,5 +204,5 @@ body_hash: FF2D68AB
 - 不中途扩大已冻结范围：超范围文件记 skipped 移交下一轮，不静默纳入。
 - 不编造发现填充报告：零发现是合法裁定；过不了四问门的降级或丢弃。
 - 不静默回落语言清单：缺失显式 skipped+原因+复跑命令；框架探测不到记 framework=unresolved，不凭猜测套条款。
- 不给缺证据的 HIGH/CRITICAL：行号过不了定位自校验就标「未锚定」，不凭印象写行号。
+- 不给缺证据的 HIGH/CRITICAL：行号过不了定位自校验就标「未锚定」，不凭印象写行号。
 - 不把「跑过测试」当「做过形式化验证」：Formal_Review_Mode 只认求解器 / 模型检测器输出；任务书未点名形式化验证时不主动启用该模式，普通评审不受影响。
